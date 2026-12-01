@@ -7,6 +7,12 @@ and decomposition of the polarimetric data into physical quantities.
 **Start with [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)**: from the downloaded hpBRDF tables to edited spectral, polarized materials.
 Research code. The code is MIT; each dataset has its own terms ([LICENSES.md](LICENSES.md)).
 
+![Material swap and gloss knob on measured aluminium](assets/material_edits.jpg)
+
+*Top: the lobe shape of measured aluminium with the colour, reflectance and polarization of other measured materials
+(`brdfkit swap`). Bottom: the same aluminium roughened with the gloss knob (`brdfkit gloss`); labels give the
+GGX-equivalent roughness and the lobe's half width. Rendered with the spectral build of GoLD_rayt.*
+
 ## What it does
 
 | Feature | Command | Description |
